@@ -1,0 +1,266 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent: #D97707;
+  --color-success: #15803D;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #DCFCE7;
+  --color-on-success-container: #14532D;
+  --color-warning: #B45309;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FEF3C7;
+  --color-on-warning-container: #78350F;
+  --color-info: #0369A1;
+  --color-on-info: #FFFFFF;
+  --color-info-container: #E0F2FE;
+  --color-on-info-container: #0C4A6E;
+
+  --color-light-primary: #004337;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #0F5C4D;
+  --color-light-on-primary-container: #FFFFFF;
+  --color-light-secondary: #904D00;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FEF3C7;
+  --color-light-on-secondary-container: #663500;
+  --color-light-tertiary: #602B1F;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #FFDAD3;
+  --color-light-on-tertiary-container: #532116;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #F7F9FB;
+  --color-light-on-background: #191C1E;
+  --color-light-surface: #F7F9FB;
+  --color-light-surface-dim: #D8DADC;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F2F4F6;
+  --color-light-surface-container: #ECEEF0;
+  --color-light-surface-container-high: #E6E8EA;
+  --color-light-surface-container-highest: #E0E3E5;
+  --color-light-on-surface: #191C1E;
+  --color-light-surface-variant: #DBE5E0;
+  --color-light-on-surface-variant: #3F4945;
+  --color-light-outline: #6F7975;
+  --color-light-outline-variant: #BFC9C4;
+  --color-light-inverse-surface: #2D3133;
+  --color-light-inverse-on-surface: #EFF1F3;
+  --color-light-inverse-primary: #8FD4C1;
+
+  --font-display: "Lalezar", "Vazirmatn", sans-serif;
+  --font-headline: "Vazirmatn", sans-serif;
+  --font-title: "Vazirmatn", sans-serif;
+  --font-body: "Vazirmatn", sans-serif;
+  --font-label: "Vazirmatn", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-page-margin: 24px;
+
+  --text-display-lg: 2.75rem;
+  --text-display-lg--line-height: 3.5rem;
+  --text-display-md: 2.25rem;
+  --text-display-md--line-height: 2.875rem;
+  --text-headline-lg: 1.75rem;
+  --text-headline-lg--line-height: 2.375rem;
+  --text-headline-md: 1.375rem;
+  --text-headline-md--line-height: 2rem;
+  --text-headline-sm: 1.125rem;
+  --text-headline-sm--line-height: 1.75rem;
+  --text-title-lg: 1rem;
+  --text-title-lg--line-height: 1.625rem;
+  --text-title-md: 0.875rem;
+  --text-title-md--line-height: 1.375rem;
+  --text-body-lg: 1rem;
+  --text-body-lg--line-height: 1.75rem;
+  --text-body-md: 0.875rem;
+  --text-body-md--line-height: 1.5rem;
+  --text-body-sm: 0.75rem;
+  --text-body-sm--line-height: 1.25rem;
+  --text-label-lg: 0.875rem;
+  --text-label-lg--line-height: 1.25rem;
+  --text-label-md: 0.75rem;
+  --text-label-md--line-height: 1rem;
+  --text-label-sm: 0.75rem;
+  --text-label-sm--line-height: 1rem;
+  --text-mono-md: 0.8125rem;
+  --text-mono-md--line-height: 1.25rem;
+}
+
+@layer base {
+  html {
+    font-family: "Vazirmatn", sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+  }
+
+  .text-display-lg {
+    font-weight: 400;
+  }
+  .text-headline-lg {
+    font-weight: 800;
+  }
+  .text-headline-md,
+  .text-headline-sm,
+  .text-title-lg,
+  .text-title-md {
+    font-weight: 700;
+  }
+  .text-label-lg,
+  .text-label-md,
+  .text-label-sm {
+    font-weight: 600;
+  }
+}
+
+@page {
+  size: A5 portrait;
+  margin: 7mm;
+}
+
+@media print {
+  html,
+  body {
+    background: #FFFFFF !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    height: auto !important;
+    min-height: 0 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-layout-reset {
+    display: block !important;
+    min-height: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    background: #FFFFFF !important;
+  }
+
+  .print-overflow-visible {
+    overflow: visible !important;
+  }
+
+  .print-invoice-card {
+    border: 1px solid #004337 !important;
+    border-radius: 3px !important;
+    box-shadow: none !important;
+    padding: 10px !important;
+    gap: 8px !important;
+    margin: 0 !important;
+    width: 100% !important;
+    max-width: none !important;
+    font-size: 10px !important;
+    line-height: 1.45 !important;
+    background: #FFFFFF !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .print-invoice-card h2 {
+    font-size: 13px !important;
+    line-height: 1.4 !important;
+  }
+
+  .print-invoice-card table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    font-size: 9.5px !important;
+  }
+
+  .print-invoice-card th,
+  .print-invoice-card td {
+    padding: 4px 5px !important;
+  }
+
+  .print-invoice-card tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .print-invoice-party {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 6px !important;
+    padding: 6px 8px !important;
+    font-size: 9.5px !important;
+  }
+
+  .print-invoice-summary {
+    grid-template-columns: 1fr 195px !important;
+    gap: 8px !important;
+    font-size: 9.5px !important;
+  }
+
+  .print-invoice-signatures {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+    padding-top: 8px !important;
+    font-size: 9.5px !important;
+  }
+
+  .print-invoice-sig-box {
+    min-height: 50px !important;
+    padding: 6px 8px !important;
+  }
+
+  .print-modal-overlay {
+    position: static !important;
+    inset: auto !important;
+    background: transparent !important;
+    padding: 0 !important;
+    display: block !important;
+    overflow: visible !important;
+  }
+
+  .print-modal-panel {
+    max-width: none !important;
+    width: 100% !important;
+    max-height: none !important;
+    overflow: visible !important;
+    border: none !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    background: #FFFFFF !important;
+  }
+
+  body.print-invoice-only * {
+    visibility: hidden !important;
+  }
+
+  body.print-invoice-only #printable-invoice-area,
+  body.print-invoice-only #printable-invoice-area * {
+    visibility: visible !important;
+  }
+
+  body.print-invoice-only #printable-invoice-area {
+    position: absolute !important;
+    top: 0 !important;
+    right: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 10px !important;
+  }
+}
+
